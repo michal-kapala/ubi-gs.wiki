@@ -73,3 +73,14 @@ Incremental segment identifier.
 
 #### ACK
 Validated acknowledgement value.
+
+### Examples
+
+`SYN` with data:
+```
+d3 7e 00 00 08 00 42 30 00 00 08 34 0a 00 01 00 b7 1a 18 02
+```
+`FIN` + `URG`:
+```
+44 6a 00 00 00 00 49 30 ff ff 72 65
+```
