@@ -1,8 +1,8 @@
-SRP (likely **Segment Relay Protocol**) is a simple transport layer-agnostic, connection-oriented protocol used for communication with Ubi services (e.g. NAT).
+SRP (likely **Segment Relay Protocol**) is a simple reliable protocol used for communication with Ubi services (e.g. GSNAT).
 
 ## Segments
 
-The packets are called segments and can be sent over TCP or UDP depending on the implementation.
+The packets are called segments and are sent over UDP.
 
 ### Header
 
@@ -10,7 +10,7 @@ The packets are called segments and can be sent over TCP or UDP depending on the
 struct stSRPSegmentHeader {
     unsigned short checksum;
     unsigned short unknown1;
-    unsigned short dataLength;
+    unsigned short dataSize;
     unsigned short flags;
     unsigned short segment;
     unsigned short ack;
@@ -50,7 +50,7 @@ unsigned int __thiscall clSegment::CalculateCheckSum(clSegment *this, __int16 st
 }
 ```
 
-#### Data length
+#### Data size
 
 Length of the data to read after header, in bytes.
 
@@ -72,7 +72,7 @@ Length of the data to read after header, in bytes.
 Incremental segment identifier.
 
 #### ACK
-Validated acknowledgement value.
+Segment identifier of the acknowledged segment.
 
 ### Examples
 
