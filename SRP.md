@@ -12,7 +12,7 @@ struct stSRPSegmentHeader {
     unsigned short unknown1;
     unsigned short dataLength;
     unsigned short flags;
-    unsigned short unknown2;
+    unsigned short segment;
     unsigned short unknown3;
 };
 ```
@@ -67,3 +67,6 @@ Length of the data to read after header, in bytes.
 | unknown | 16 |
 | unknown | 32 |
 | Protocol ID (SRP) | 64 |
+
+#### Segment
+Incremental segment identifier.
