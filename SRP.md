@@ -1,0 +1,69 @@
+SRP (likely **Segment Relay Protocol**) is a simple transport layer-agnostic, connection-oriented protocol used for communication with Ubi services (e.g. NAT).
+
+## Segments
+
+The packets are called segments and can be sent over TCP or UDP depending on the implementation.
+
+### Header
+
+```cpp
+struct stSRPSegmentHeader {
+    unsigned short checksum;
+    unsigned short unknown1;
+    unsigned short dataLength;
+    unsigned short flags;
+    unsigned short unknown2;
+    unsigned short unknown3;
+};
+```
+
+#### Checksum
+
+```cpp
+unsigned int __thiscall clSegment::CalculateCheckSum(clSegment *this, __int16 startValue)
+{
+  int len; // edx
+  unsigned int checkBase; // eax
+  int halfLen; // edx
+  bool bEvenLen; // zf
+  int buffPtr; // ecx
+
+  len = this->length;
+  *this->buff = startValue;
+  checkBase = 0;
+  halfLen = len >> 1;
+  bEvenLen = this->length % 2 == 0;
+  buffPtr = this->buffPtr;
+  if ( !bEvenLen )                              // if odd, add the first byte as extra
+    checkBase = *buffPtr++;
+  if ( halfLen > 0 )
+  {
+    do
+    {
+      checkBase += *buffPtr;
+      buffPtr += 2;
+      --halfLen;
+    }
+    while ( halfLen );
+  }
+  return ~(checkBase + (checkBase >> 16) + ((checkBase + (checkBase >> 16)) >> 16));
+}
+```
+
+#### Data length
+
+Length of the data to read after header, in bytes.
+
+#### Flags
+
+6 least significant bits are reserved for packet type, the rest is protocol identifier which should be set to 1 (0x40) for SRP.
+
+| Flag | Value |
+|---|---|
+| FIN | 1 |
+| SYN | 2 |
+| ACK | 4 |
+| URG | 8 |
+| unknown | 16 |
+| unknown | 32 |
+| Protocol ID (SRP) | 64 |
