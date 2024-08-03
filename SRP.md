@@ -13,7 +13,7 @@ struct stSRPSegmentHeader {
     unsigned short dataLength;
     unsigned short flags;
     unsigned short segment;
-    unsigned short unknown3;
+    unsigned short ack;
 };
 ```
 
@@ -70,3 +70,5 @@ Length of the data to read after header, in bytes.
 
 #### Segment
 Incremental segment identifier.
+
+#### ACK
