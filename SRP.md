@@ -72,3 +72,4 @@ Length of the data to read after header, in bytes.
 Incremental segment identifier.
 
 #### ACK
+Validated acknowledgement value.
