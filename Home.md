@@ -1,12 +1,7 @@
-GS (Game Service) was an online game feature SDK developed by Ubisoft.
+This wiki contains research on Ubisoft's Game Service SDK, its protocols and architecture, aiming to enable online service emulation for legacy titles.
 
-It allowed for implementation of user auth, friends, matchmaking, in-game chat, CD key validation and more.
+## Network protocols
 
-The games published by Ubisoft ca. 2000-2005 used `gsconnect.ubi.com` for online configuration, along with a dedicated network protocol suite.
-
-This wiki contains research on the framework, its protocols and architecture, aiming to enable online service emulation for legacy titles.
-
-
-
-
-
+| Protocol | Description |
+|:-:|:-:|
+| [SRP](SRP) | Low-level protocol implementing reliability-like features on top of UDP |
