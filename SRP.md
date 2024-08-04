@@ -76,9 +76,20 @@ Incremental segment identifier.
 #### ACK
 Segment identifier of the acknowledged segment.
 
+### Window
+
+```cpp
+struct stSRPWindow {
+    unsigned short windowSize;
+    unsigned short signature;
+    unsigned short checksumInitValue;
+    unsigned short windowBufSize;
+};
+```
+
 ### Examples
 
-`SYN` with data:
+`SYN` with window data:
 ```
 d3 7e 00 00 08 00 42 30 00 00 08 34 0a 00 01 00 b7 1a 18 02
 ```
