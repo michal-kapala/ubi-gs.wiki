@@ -80,17 +80,17 @@ Segment identifier of the acknowledged segment.
 
 ```cpp
 struct stSRPWindow {
-    unsigned short windowSize;
-    unsigned short signature;
+    unsigned short tail;
+    unsigned short senderSig;
     unsigned short checksumInitValue;
     unsigned short windowBufSize;
 };
 ```
 
-#### Window size
-Window size in bytes.
+#### Tail
+The receiving window's size in bytes.
 
-#### Signature
+#### Sender signature
 The sender's signature to be used by receiver.
 
 #### Checksum initial value
