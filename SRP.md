@@ -9,7 +9,7 @@ The packets are called segments and are sent over UDP.
 ```cpp
 struct stSRPSegmentHeader {
     unsigned short checksum;
-    unsigned short unknown1;
+    unsigned short signature;
     unsigned short dataSize;
     unsigned short flags;
     unsigned short segment;
