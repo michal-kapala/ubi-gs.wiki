@@ -49,6 +49,8 @@ unsigned int __thiscall clSegment::CalculateCheckSum(clSegment *this, __int16 st
   return ~(checkBase + (checkBase >> 16) + ((checkBase + (checkBase >> 16)) >> 16));
 }
 ```
+#### Signature
+The value is sent as the 2nd u16 of the SYN response's data and resent in later requests without changes.
 
 #### Data size
 
