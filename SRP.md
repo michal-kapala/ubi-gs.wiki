@@ -87,6 +87,18 @@ struct stSRPWindow {
 };
 ```
 
+#### Window size
+Window size in bytes.
+
+#### Signature
+The sender's signature to be used by receiver.
+
+#### Checksum initial value
+The value used as `startValue` in checksum calculation algorithm.
+
+#### Window buffer size
+Buffer size for the response without header (max 4kB).
+
 ### Examples
 
 `SYN` with window data:
