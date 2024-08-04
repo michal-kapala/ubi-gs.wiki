@@ -12,7 +12,7 @@ struct stSRPSegmentHeader {
     unsigned short signature;
     unsigned short dataSize;
     unsigned short flags;
-    unsigned short segment;
+    short segment;
     unsigned short ack;
 };
 ```
