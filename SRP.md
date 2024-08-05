@@ -94,7 +94,7 @@ The receiving window's size in bytes.
 The sender's signature to be used by receiver.
 
 #### Checksum initial value
-The value used as `startValue` in checksum calculation algorithm.
+The value used as `startValue` in checksum calculation algorithm for the response.
 
 #### Window buffer size
 Buffer size for the response without header (max 4kB).
