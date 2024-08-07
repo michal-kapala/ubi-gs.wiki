@@ -1,7 +1,7 @@
-CD Key service validated online key activation and authorized the game for online feature access.
+CD-Key service validated online key activation and authorized the game for online feature access.
 
 ## Protocol
-Internally `GSCDKey` service uses the following classes:
+Internally CD-Key service uses the following classes:
 - `clDataList` for data serialization
 - `clCDKeyMessage` (a wrapper for `clSimpleMessage`) for data encryption
 - `CMessageBuffer` for message queueing
