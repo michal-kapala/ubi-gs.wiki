@@ -2,9 +2,9 @@ CD Key service validated online key activation and authorized the game for onlin
 
 ## Protocol
 Internally `GSCDKey` service uses the following classes:
-- `CMessageBuffer` for message queueing
-- `clCDKeyMessage` (a wrapper for `clSimpleMessage`) for data encryption
 - `clDataList` for data serialization
+- `clCDKeyMessage` (a wrapper for `clSimpleMessage`) for data encryption
+- `CMessageBuffer` for message queueing
 
 ## Transaction
 There are 5 request/response exchanges with the CD Key service:
