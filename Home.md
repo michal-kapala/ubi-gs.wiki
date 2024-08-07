@@ -9,7 +9,7 @@ This wiki contains research on Ubisoft's Game Service SDK, its protocols and arc
 | IRC | unknown (TCP) | In-game chat  |
 | Router | unknown (TCP) | Game data |
 | [GSCDKey](/michal-kapala/gsconnect/wiki/CD-Key-service) | CDKM (UDP) | Auth and key validation |
-| Proxy | unknown |  |
+| Proxy | unknown | Ladder scores and persistent data |
 
 ## Network protocols
 
