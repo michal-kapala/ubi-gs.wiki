@@ -8,7 +8,7 @@ This wiki contains research on Ubisoft's Game Service SDK, its protocols and arc
 | GSNAT | [SRP](/michal-kapala/gsconnect/wiki/SRP) | Connectivity over NAT |
 | IRC | unknown (TCP) | In-game chat  |
 | Router | unknown (TCP) | Game data |
-| [GSCDKey](/michal-kapala/gsconnect/wiki/CD-Key-service) | GS messages (UDP) | Auth and key validation |
+| [GSCDKey](/michal-kapala/gsconnect/wiki/CD-Key-service) | SimpleMessage (UDP) | Auth and key validation |
 | Proxy | unknown |  |
 
 ## Network protocols
