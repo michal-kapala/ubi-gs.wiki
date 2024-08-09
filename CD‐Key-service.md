@@ -14,3 +14,17 @@ There are 5 request/response exchanges with the CD Key service:
 3. Authorization
 4. Validation
 5. Player status
+
+### Challenge Request
+
+#### Request
+```cpp
+struct cdKeyActivationChallenge {
+  unsigned char msgType;
+  unsigned int size;
+  unsigned char encDataList[16];
+  unsigned short decryptBufSize;
+};
+```
+
+#### Response
