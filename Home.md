@@ -16,3 +16,6 @@ This wiki contains research on Ubisoft's Game Service SDK, its protocols and arc
 | Protocol | Description |
 |:-:|:-:|
 | [SRP](/michal-kapala/gsconnect/wiki/SRP) | Low-level protocol implementing reliability-like features on top of UDP |
+
+## Games
+Unverified list of titles that may depend on GS is available [here](https://gist.github.com/Joshhhuaaa/94579e63e52eea8c8d2a90f6f8a53b34).
