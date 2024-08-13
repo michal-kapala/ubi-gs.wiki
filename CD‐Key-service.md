@@ -22,18 +22,17 @@ Initial handshake with the server.
 
 #### Payload
 ```cpp
-struct cdKeyActivationChallenge {
+struct cdKeyActChalReq {
   unsigned char msgType;
   unsigned int size;
-  unsigned char encDataList[16];
-  unsigned short decryptBufSize;
+  unsigned char encDataList[18];
 };
 ```
 
 Note:
 1. `msgType` is 0xD3
 2. `size` is big-endian
-3. After decryption, the data list contains:
+3. After decryption (Blowfish), the data list contains:
     - message ID (string)
     - hardcoded 1 value (string)
     - hardcoded 1 value (string)
