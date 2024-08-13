@@ -23,7 +23,7 @@ s<text>\0
 ## clDataBin
 The bytes are serialized in little-endian.
 ```
-b<1/2/4 bytes>
+b<4 bytes of size><data>
 ```
 
 ## clDataList
