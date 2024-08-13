@@ -33,9 +33,9 @@ Note:
 1. `msgType` is 0xD3
 2. `size` is big-endian
 3. After decryption (Blowfish), the data list contains:
-    - message ID (string)
-    - hardcoded 1 value (string)
-    - hardcoded 1 value (string)
+    - message ID - incremental packet id (string)
+    - request ID - 1 (string)
+    - unknown - 1 (string)
     - empty data list
 
 ### Response
