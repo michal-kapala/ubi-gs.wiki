@@ -39,3 +39,10 @@ Note:
     - empty data list
 
 ### Response
+The response contains a result value and a buffer on success.
+
+#### Payload
+The data list looks like this serialized:
+```python
+b's1\0s1\0s1\0[s38\0[b\x00\x00\x00\x14<20 bytes>]]'
+```
