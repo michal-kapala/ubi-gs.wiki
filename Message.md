@@ -1,4 +1,4 @@
-Game data protocol used by [router](/michal-kapala/gsconnect/wiki/Router-service) service.
+Game data protocol used by [router](/michal-kapala/gsconnect/wiki/Router-service) service. By default uses TCP, however UDP traffic is possible too.
 
 ## Header
 The header differs slightly depending on [property](#Property):
