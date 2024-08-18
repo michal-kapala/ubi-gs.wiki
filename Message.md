@@ -183,8 +183,8 @@ Identifier of the payload.
 This field varies depending on the [property's](#Property) value.
 
 For both GS message variants, the 6th byte is split:
-- upper nimble is sender
-- lower nimble is receiver
+- upper nibble is sender
+- lower nibble is receiver
 
 | Value | Sender/receiver|
 |:-----:|---------------------|
@@ -201,3 +201,6 @@ For both GS message variants, the 6th byte is split:
 
 
 For game messages instead there's only sender (u16).
+
+## Payload
+The payload is a [`DataList`](/michal-kapala/gsconnect/wiki/Data-types#cldatalist) with format depending on the [type](#Type) of a request.
