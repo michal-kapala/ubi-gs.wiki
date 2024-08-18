@@ -2,4 +2,4 @@ Router server acted as a proxy between game clients and Ubisoft's backend servic
 
 ## Protocol
 
-Router uses GS messages over TCP with optional UDP implementation.
+Router uses [GS messages](/michal-kapala/gsconnect/wiki/Message) over TCP with optional UDP implementation.
