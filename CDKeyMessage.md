@@ -1,4 +1,4 @@
-A simplified version of [GS message](/michal-kapala/gsconnect/wiki/Message) protocol for CD-Key service based on `SimpleMessage`.
+A simplified UDP version of [GS message](/michal-kapala/gsconnect/wiki/Message) protocol for CD-Key service based on `SimpleMessage`.
 
 ```cpp
 struct CDKeyMessage {
