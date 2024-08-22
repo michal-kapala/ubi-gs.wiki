@@ -177,6 +177,7 @@ Identifier of the payload.
 | 212   | GROUPSZDATA                  |
 | 219   | KEY_EXCHANGE                 |
 | 221   | REQUESTPORTID                |
+| 222   | REQUESTMOTD                  |
 
 #### Sender/receiver
 
