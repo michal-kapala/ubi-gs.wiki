@@ -170,6 +170,7 @@ Identifier of the payload.
 | 199   | GETPERSISTANTGROUPINFO       |
 | 202   | UPDATEGROUPPING              |
 | 203   | DEFERREDGAMESTARTED          |
+| 204   | PROXY_HANDLER                |
 | 205   | BEGINCLIENTHOSTGAME          |
 | 209   | LOBBY_MSG                    |
 | 210   | LOBBYSERVERLOGIN             |
