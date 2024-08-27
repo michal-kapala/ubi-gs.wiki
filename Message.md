@@ -100,7 +100,7 @@ Identifier of the payload.
 | 74    | UPDATEFRIEND                 |
 | 75    | ADDFRIEND                    |
 | 76    | DELFRIEND                    |
-| 77    | LOGINWAITMODULE              |
+| 77    | [LOGINWAITMODULE](#LOGINWAITMODULE)              |
 | 78    | LOGINFRIENDS                 |
 | 79    | ADDIGNOREFRIEND              |
 | 80    | DELIGNOREFRIEND              |
@@ -116,7 +116,7 @@ Identifier of the payload.
 | 90    | PEERMSG                      |
 | 91    | PEERPLAYER                   |
 | 92    | DISCONNECTFRIENDS            |
-| 93    | JOINWAITMODULE               |
+| 93    | [JOINWAITMODULE](#JOINWAITMODULE) |
 | 94    | LOGINSESSION                 |
 | 95    | DISCONNECTSESSION            |
 | 96    | PLAYERDISCONNECT             |
@@ -125,7 +125,7 @@ Identifier of the payload.
 | 99    | STARTGAME                    |
 | 100   | CHANGEVERSION                |
 | 101   | PAGER                        |
-| 102   | LOGIN                        |
+| 102   | [LOGIN](#LOGIN)              |
 | 103   | PHOTO                        |
 | 104   | LOGINARENA                   |
 | 106   | SQLCREATE                    |
@@ -215,3 +215,38 @@ It can be extended with additional data appended at the end.
 ```python
 [b'<request type byte>']
 ```
+
+### LOGINWAITMODULE
+Authentication request to a wait module.
+
+#### Request
+```python
+['username']
+```
+
+#### Response
+Standard [`GSSUCCESS`](#GSSUCCESS).
+
+### JOINWAITMODULE
+A service's redirection to its wait module.
+
+#### Request
+No payload.
+
+#### Response
+An extended [`GSSUCCESS`](#GSSUCCESS). The wait module's port is a little-endian u32 buffer.
+```python
+[b'request type byte', ['wm host', b'port']]
+```
+
+### LOGIN
+Login form data. This is the only known [`GSEncryptMessage`](/michal-kapala/gsconnect/wiki/Message#property) to be used.
+
+#### Request
+
+```python
+['username', 'password', 'game name', b'save pass flag']
+```
+
+#### Response
+Standard [`GSSUCCESS`](#GSSUCCESS).
