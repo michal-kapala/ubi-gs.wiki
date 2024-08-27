@@ -206,3 +206,12 @@ For game messages instead there's only sender (u16).
 
 ## Payload
 The payload is a [`DataList`](/michal-kapala/gsconnect/wiki/Data-types#cldatalist) with format depending on the [type](#Type) of a request.
+
+### GSSUCCESS
+The server's response indicating the previous request (referenced by its message type) was processed successfully.
+
+It can be extended with additional data appended at the end.
+
+```python
+[b'<request type byte>']
+```
