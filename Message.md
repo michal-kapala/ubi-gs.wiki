@@ -73,7 +73,7 @@ Identifier of the payload.
 | 32    | LEAVESESSION                 |
 | 33    | JOINLEAVE                    |
 | 34    | SESSIONREMOVE                |
-| 38    | GSSUCCESS                    |
+| 38    | [GSSUCCESS](#GSSUCCESS)      |
 | 39    | GSFAIL                       |
 | 40    | BEGINGAME                    |
 | 45    | UPDATEPLAYERINFO             |
