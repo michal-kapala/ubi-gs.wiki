@@ -1,6 +1,6 @@
 Game data protocol used by [router](/michal-kapala/gsconnect/wiki/Router-service) service. By default uses TCP, however UDP traffic is possible too.
 
-## Header
+# Header
 The header differs slightly depending on [property](#Property):
 
 1. `GSMessage` and `GSEncryptMessage`
@@ -23,16 +23,16 @@ struct GameMessageHeader {
 };
 ```
 
-### Size
+## Size
 The message's size in bytes, self-inclusive (3 bytes, big endian).
 
-### Message flags
+## Message flags
 The 4th byte is divided into property (2b) and priority (6b) values.
 
-#### Priority
+## Priority
 The priority of a message (6 least significant bits).
 
-#### Property
+## Property
 The upper 2 bits encode the message's variant:
 
 | Value | Variant | Encryption |
@@ -41,7 +41,7 @@ The upper 2 bits encode the message's variant:
 | 1 | `GameMessage` | - |
 | 2 | `GSEncryptMessage` | Blowfish |
 
-### Type
+## Type
 Identifier of the payload.
 
 | ID | Message type |
@@ -180,7 +180,7 @@ Identifier of the payload.
 | 221   | REQUESTPORTID                |
 | 222   | REQUESTMOTD                  |
 
-#### Sender/receiver
+### Sender/receiver
 
 This field varies depending on the [property's](#Property) value.
 
@@ -204,10 +204,10 @@ For both GS message variants, the 6th byte is split:
 
 For game messages instead there's only sender (u16).
 
-## Payload
+# Payload
 The payload is a [`DataList`](/michal-kapala/gsconnect/wiki/Data-types#cldatalist) with format depending on the [type](#Type) of a request.
 
-### GSSUCCESS
+## GSSUCCESS
 The server's response indicating the previous request (referenced by its message type) was processed successfully.
 
 It can be extended with additional data appended at the end.
@@ -216,37 +216,37 @@ It can be extended with additional data appended at the end.
 [b'<request type byte>']
 ```
 
-### LOGINWAITMODULE
+## LOGINWAITMODULE
 Authentication request to a wait module.
 
-#### Request
+### Request
 ```python
 ['username']
 ```
 
-#### Response
+### Response
 Standard [`GSSUCCESS`](#GSSUCCESS).
 
-### JOINWAITMODULE
+## JOINWAITMODULE
 A service's redirection to its wait module.
 
-#### Request
+### Request
 No payload.
 
-#### Response
+### Response
 An extended [`GSSUCCESS`](#GSSUCCESS). The wait module's port is a little-endian u32 buffer.
 ```python
 [b'request type byte', ['wm host', b'port']]
 ```
 
-### LOGIN
+## LOGIN
 Login form data. This is the only known [`GSEncryptMessage`](/michal-kapala/gsconnect/wiki/Message#property) to be used.
 
-#### Request
+### Request
 
 ```python
 ['username', 'password', 'game name', b'save pass flag']
 ```
 
-#### Response
+### Response
 Standard [`GSSUCCESS`](#GSSUCCESS).
