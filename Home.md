@@ -5,7 +5,7 @@ This wiki contains research on Ubisoft's Game Service SDK, its protocols and arc
 | Service | Protocol(s) | Description |
 |:-:|:-:|:-:|
 | GSConnect | HTTP | Online service configuration |
-| NAT | [SRP](/michal-kapala/ubi-gs/wiki/SRP) | NAT traversal |
+| NAT | [SRP](/michal-kapala/ubi-gs/wiki/SRP), [GSM](/michal-kapala/ubi-gs/wiki/Message) | NAT traversal |
 | IRC | [IRC](https://en.wikipedia.org/wiki/IRC) | In-game chat  |
 | [Router](/michal-kapala/ubi-gs/wiki/Router-service) | [GSM](/michal-kapala/ubi-gs/wiki/Message) | Service connectivity |
 | [CD-Key](/michal-kapala/ubi-gs/wiki/CD%E2%80%90Key-service) | [CDKM](/michal-kapala/ubi-gs/wiki/CDKeyMessage) | Auth and key validation |
