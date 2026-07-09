@@ -1,4 +1,4 @@
-The first element of a `LOBBY_MSG` [data list](#Data-types#cldatalist/Data-types#cldatalist) is the identifier of the request.
+The first element of a `LOBBY_MSG` [data list](/michal-kapala/ubi-gs/wiki/Data-types#cldatalist) is the identifier of the request.
 
 | ID | Message type |
 |:--:|:------------:|
