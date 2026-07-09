@@ -172,7 +172,7 @@ Identifier of the payload.
 | 203   | DEFERREDGAMESTARTED          |
 | 204   | PROXY_HANDLER                |
 | 205   | BEGINCLIENTHOSTGAME          |
-| 209   | LOBBY_MSG                    |
+| 209   | [LOBBY_MSG](/michal-kapala/ubi-gs/wiki/Lobby-messages) |
 | 210   | LOBBYSERVERLOGIN             |
 | 211   | SETGROUPSZDATA               |
 | 212   | GROUPSZDATA                  |
