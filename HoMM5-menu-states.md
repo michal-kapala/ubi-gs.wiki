@@ -103,12 +103,30 @@ int __userpurge NUbi::CStateInRoom::ProcessGameLeave@<eax>(int a1@<ecx>, CUbiMac
 
 | ID | Class |
 |:--:|:------------:|
+| 0x8C299BC1 | NUbi::SLoginRcv_AccountCreationResult |
+| 0x8C299C00 | NUbi::SLoginRcv_LoginRouterResult |
+| 0x8C299C01 | NUbi::SLoginRcv_JoinWaitModuleResult |
+| 0x8C299C02 | NUbi::SLoginRcv_LoginWaitModuleResult |
+| 0x8C299C03 | NUbi::SPSRcv_LoginResult |
+| 0x8C299C04 | NUbi::SLobbyRcv_LoginReply |
+| 0x8C299C05 | NUbi::SLobbyRcv_NewLobby |
+| 0x8C299C06 | NUbi::SLobbyRcv_JoinLobbyReply |
+| 0x8C299C07 | NUbi::SLobbyRcv_NewRoom |
+| 0x8C299C08 | NUbi::SLobbyRcv_JoinRoomReply |
+| 0x8C299C0D | NUbi::SLobbyRcv_GroupLeaveReply |
+| 0x8C299C0E | NUbi::SLobbyRcv_SetPlayerInfoReply |
+| 0x8C299C10 | NUbi::SLobbyRcv_GroupRemove |
+| 0x8C299C13 | NUbi::SLobbyRcv_UpdateRoomConfigReply |
+| 0x8C299C80 | NUbi::SPSRcv_GetDataReply |
 | 0x8C29A400 | NUbi::SInit |
 | 0x8C29A440 | NUbi::SReset |
+| 0x8C29BB40 | NUbi::SLoginRcv_LoginDisconnection |
 | 0x8C29BC80 | NUbi::SGameEnter |
+| 0x8C29BD00 | NUbi::SNAT_RequestFinished |
 | 0x8C29C340 | NUbi::SGameLeave |
 | 0x8C29C440 | NUbi::SGameCreate |
 | 0x8C29D280 | NUbi::SGameChange |
+| 0x8C29D400 | NUbi::SIRCRcv_Welcome |
 | 0x8C2A7385 | NUbi::NLAN::SDriverNewClient |
 | 0x8C2A7386 | NUbi::NLAN::SDriverRemoveClient |
 | 0x8C2A8B40 | NUbi::SStep |
@@ -116,24 +134,34 @@ int __userpurge NUbi::CStateInRoom::ProcessGameLeave@<eax>(int a1@<ecx>, CUbiMac
 | 0x8C2A9380 | NUbi::NLAN::SEnterGameRequestPacket |
 | 0x8C2A9381 | NUbi::NLAN::SEnterGameAllowedPacket |
 | 0x8C2A93C0 | NUbi::NLAN::SDriverKicked |
+| 0x8C2A9AC0 | NUbi::NLAN::SUpdateGamesListWithOwnGame |
 | 0x8C2A9C00 | NUbi::NLAN::SGameInfoPacket |
 | 0x8C2AA380 | NUbi::NLAN::SLeaveGamePacket |
 | 0x8C2AC2C0 | NUbi::SIRCKickedForFlood |
+| 0x8C2ACC02 | NUbi::SPSRcv_SetDataReply |
+| 0x8C2ACC40 | NUbi::SSaveProfile |
+| 0x8C2ACC41 | NUbi::SLoadProfile |
+| 0x8C2B0B80 | NUbi::SLobbyRcv_StartGameReply |
+| 0x8C2B0B81 | NUbi::SLobbyRcv_GameReadyReply |
 | 0x8C2B74C0 | NUbi::NLAN::SDriverIPNetworkBroadcast |
 | 0x8C2B7BC0 | NUbi::NLAN::SGameChatPacket |
+| 0x8C2C7C81 | NUbi::SLobbyRcv_MatchStarted |
+| 0x8C2C8C80 | NUbi::SLobbyRcv_SubmitMatchResultReply |
+| 0x8C2C9C40 | NUbi::SLobbyRcv_MatchFinishReply |
 | 0x8C2CEB80 | NUbi::SSelfProcessingMessage |
+| 0x8C315480 | NUbi::SLadderQueryRcv_RequestReply |
 | 0x8C32E3C0 | NUbi::NLAN::SEnterGameDeniedPacket |
+| 0x8C334B00 | NUbi::SFriendsRcv_LoginResult |
+| 0x8C336C40 | NUbi::SLoginRcv_PlayerInfo |
+| 0x8C3464C1 | NUbi::SRcvActivationID |
+| 0x8C346500 | NUbi::SRcvAuthorizationID |
+| 0x8C349300 | NUbi::SRcvValidationResponse |
+| 0x8C349301 | NUbi::SRcvPlayerStatusRequest |
 
 
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+
+NUbi::SLobbyRcv_CreateRoomReply
+
 |  |  |
 |  |  |
 |  |  |
