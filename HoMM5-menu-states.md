@@ -102,7 +102,7 @@ int __userpurge NUbi::CStateInRoom::ProcessGameLeave@<eax>(int a1@<ecx>, CUbiMac
 `MessageProcessorFun` uses data structures to pass arguments into the registered callbacks. This list also contains other structures (game version 1.60).
 
 | ID | Class |
-|:--:|:------------:|
+|:--:|------------|
 | 0x8C299BC1 | NUbi::SLoginRcv_AccountCreationResult |
 | 0x8C299C00 | NUbi::SLoginRcv_LoginRouterResult |
 | 0x8C299C01 | NUbi::SLoginRcv_JoinWaitModuleResult |
