@@ -103,6 +103,8 @@ int __userpurge NUbi::CStateInRoom::ProcessGameLeave@<eax>(int a1@<ecx>, CUbiMac
 
 | ID | Class |
 |:--:|------------|
+| 0x160BCC80 | NDb::SAdvMapDesc |
+| 0x1929DC00 | NDb::SUIGameRoot |
 | 0x8C299BC1 | NUbi::SLoginRcv_AccountCreationResult |
 | 0x8C299C00 | NUbi::SLoginRcv_LoginRouterResult |
 | 0x8C299C01 | NUbi::SLoginRcv_JoinWaitModuleResult |
