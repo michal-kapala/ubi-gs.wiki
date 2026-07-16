@@ -187,14 +187,3 @@ int __userpurge NUbi::CStateInRoom::ProcessGameLeave@<eax>(int a1@<ecx>, CUbiMac
 | 0x8C346500 | NUbi::SRcvAuthorizationID |
 | 0x8C349300 | NUbi::SRcvValidationResponse |
 | 0x8C349301 | NUbi::SRcvPlayerStatusRequest |
-
-
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
